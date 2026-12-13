@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+bh
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Gas Guard | Safety Dashboard</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+
+          <header>
+              <h1>🛡️ GAS GUARD</h1>
+                  <p>Gas Leakage Detection & Alert System</p>
+                    </header>
+
+                      <main>
+                          <section class="dashboard">
+                                <h2>System Dashboard</h2>
+
+                                      <div id="statusLight" class="light green"></div>
+                                            <h2 id="statusText">SYSTEM NORMAL</h2>
+                                                  <p id="statusMessage">No gas leakage detected.</p>
+
+                                                        <button onclick="changeStatus('green')">
+                                                                Normal
+                                                                      </button>
+
+                                                                            <button onclick="changeStatus('yellow')">
+                                                                                    Warning
+                                                                                          </button>
+
+                                                                                                <button onclick="changeStatus('red')">
+                                                                                                        Danger
+                                                                                                              </button>
+
+                                                                                                                    <button onclick="resetSystem()">
+                                                                                                                            Reset System
+                                                                                                                                  </button>
+                                                                                                                                      </section>
+
+                                                                                                                                          <section>
+                                                                                                                                                <h2>Alert History</h2>
+                                                                                                                                                      <ul id="history">
+                                                                                                                                                              <li>System started successfully.</li>
+                                                                                                                                                                    </ul>
+                                                                                                                                                                        </section>
+                                                                                                                                                                          </main>
+
+                                                                                                                                                                            <footer>
+                                                                                                                                                                                <p>Gas Guard Project | Software Simulation</p>
+                                                                                                                                                                                  </footer>
+
+                                                                                                                                                                                    <script src="script.js"></script>
+                                                                                                                                                                                    </body>
+                                                                                                                                                                                    </html>
+
+
+                                                                                                                                                                            
